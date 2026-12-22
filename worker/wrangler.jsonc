@@ -20,9 +20,14 @@
    * beta — where the station is documented as deliberately off-pointing — and beta gets there on
    * its own in a few weeks. A collector already running is the difference between catching that
    * and hearing about it afterwards.
+   *
+   * Stopped on 13 December 2026, its question answered: the negative branch of beta was recorded
+   * live from 19 November to 11 December, down to −74°, and mirrors the positive one. The worker
+   * stays deployed so /report still reads the record; with no recent run, /status answers
+   * `live: null` and the home page leaves its broadcast line out. Put the cron back to restart.
    */
   "triggers": {
-    "crons": ["* * * * *"]
+    "crons": []
   },
 
   "d1_databases": [
